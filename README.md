@@ -1,6 +1,6 @@
 # Proyecto_ED
 
-Proyecto de Estructura de Datos sobre un taller: **Vulcanizadora y Taller "El Campeón"** (San Felipe, Gto.).
+Proyecto de Estructura de Datos sobre un taller: **Vulcanizadora "El Campeón"** (San Felipe, Gto.).
 
 ## Integrantes
 
